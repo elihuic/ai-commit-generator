@@ -1,6 +1,6 @@
 <idea-plugin>
     <id>com.hiper.iacommit.ai-commit-generator</id>
-    <name>AI Commit Generator</name>
+    <name>Hiper AI Commit Generator</name>
     <vendor url="https://github.com/elihuic">hiperproductividad</vendor>
 
     <description><![CDATA[
