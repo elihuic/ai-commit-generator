@@ -25,7 +25,7 @@ jobs:
         run: ./gradlew buildPlugin --no-daemon
 
       - name: Upload plugin ZIP artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ai-commit-generator-plugin
           path: build/distributions/*.zip
