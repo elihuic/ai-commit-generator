@@ -4,10 +4,10 @@
     <vendor url="https://github.com/elihuic">hiperproductividad</vendor>
 
     <description><![CDATA[
-        Genera mensajes de commit inteligentes automáticamente analizando los cambios del código (git diff) y extrayendo el ticket de la rama actual.
+        Automatically generates clear Git commit messages by analyzing code changes (git diff) and extracting the issue ticket from the current Git branch.
     ]]></description>
 
-    <!-- Dependencias obligatorias: plataforma base y módulo de Git -->
+    <!-- Mandatory dependencies: core platform and Git module -->
     <depends>com.intellij.modules.platform</depends>
     <depends>Git4Idea</depends>
 
@@ -16,7 +16,7 @@
     <extensions defaultExtensionNs="com.intellij">
         <errorHandler implementation="com.intellij.diagnostic.JetBrainsMarketplaceErrorReportSubmitter"/>
 
-        <!-- Panel de configuración en File > Settings > Tools > Hiper AI Commit Generator -->
+        <!-- Settings panel under File > Settings > Tools > Hiper AI Commit Generator -->
         <applicationConfigurable
                 parentId="tools"
                 instance="com.hiper.iacommit.CommitGeneratorConfigurable"
@@ -24,19 +24,19 @@
                 displayName="AI Commit Generator"/>
     </extensions>
 
-    <!-- Listener automático al cambiar de rama en Git -->
+    <!-- Automatic listener when switching Git branches -->
     <projectListeners>
         <listener
                 class="com.hiper.iacommit.BranchChangeListener"
                 topic="git4idea.repo.GitRepositoryChangeListener"/>
     </projectListeners>
 
-    <!-- Acción en la barra de herramientas del panel de Commit -->
+    <!-- Action in the Commit tool window toolbar -->
     <actions>
         <action id="com.hiper.iacommit.GenerateCommitAction"
                 class="com.hiper.iacommit.GenerateCommitAction"
-                text="Generar Mensaje con IA"
-                description="Genera el mensaje de commit analizando los cambios y la rama actual"
+                text="Generate Commit Message with AI"
+                description="Generates the commit message by analyzing code changes and the current branch"
                 icon="AllIcons.Actions.IntentionBulb">
             <add-to-group group-id="Vcs.MessageActionGroup" anchor="first"/>
         </action>
