@@ -1,12 +1,21 @@
-<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M32.0845 7.94025V4H24.0203V7.9896H16.029V4H7.91553V7.94025H4V36H16.0044V32.0045C16.0058 30.9457 16.4274 29.9308 17.1766 29.1826C17.9258 28.4345 18.9412 28.0143 20 28.0143C21.0588 28.0143 22.0743 28.4345 22.8234 29.1826C23.5726 29.9308 23.9942 30.9457 23.9956 32.0045V36H36V7.94025H32.0845Z"
-          fill="url(#paint0_linear)"/>
-    <defs>
-        <linearGradient id="paint0_linear" x1="2.94192" y1="4.89955" x2="37.7772" y2="39.7345"
-                        gradientUnits="userSpaceOnUse">
-            <stop offset="0.15937" stop-color="#3BEA62"/>
-            <stop offset="0.5404" stop-color="#3C99CC"/>
-            <stop offset="0.93739" stop-color="#6B57FF"/>
-        </linearGradient>
-    </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="hGrad" x1="6" y1="12" x2="18" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="eGrad" x1="21" y1="12" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="9" fill="#161E2E" />
+  <path d="M8 12V30M18 12V30M8 21H18" stroke="url(#hGrad)" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M31 12H22V17M30 21H22V30H31" stroke="url(#eGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="18" cy="25" r="2" fill="#A855F7" />
+  <circle cx="23" cy="18" r="2" fill="#38BDF8" />
+  <line x1="18" y1="25" x2="23" y2="18" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M33.5 6.5L34.3 8.7L36.5 9.5L34.3 10.3L33.5 12.5L32.7 10.3L30.5 9.5L32.7 8.7L33.5 6.5Z" fill="#FACC15" />
+  <circle cx="30" cy="6.5" r="0.9" fill="#FACC15" />
 </svg>
